@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Japan Food Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="announcement">A LITTLE TASTE OF JAPAN · 日本の食を楽しもう</div>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark">和</span><span>Japan Food
+                    Guide<small>食から知る日本</small></span></a>
+            <div class="header-actions"><select class="lang-select" data-language aria-label="Select language">
+                    <option value="ja">日本語</option>
+                    <option value="en">English</option>
+                    <option value="bn">বাংলা</option>
+                    <option value="ar">العربية</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="zh">中文</option>
+                    <option value="ne">नेपाली</option>
+                    <option value="ko">한국어</option>
+                </select><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
+            <nav class="nav-menu"><a href="index.html" data-i18n="navMain">メインページ</a><a href="food.html"
+                    data-i18n="navFood">日本食</a><a href="culture.html" data-i18n="navCulture">食文化</a><a
+                    href="manner.html" data-i18n="navManner">食事マナー</a><a class="active" href="contact.html"
+                    data-i18n="navContact">お問い合わせ</a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow" data-i18n="navContact">お問い合わせ</div>
+                <h1 data-i18n="contactPageTitle">お問い合わせ</h1>
+                <p class="hero-copy" data-i18n="contactPageDesc">サイトについての質問や感想があれば、気軽にメッセージを送ってください。</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container contact-wrap">
+                <aside class="contact-info">
+                    <div class="info-icon">✉</div>
+                    <h2 data-i18n="contactCardTitle">気軽にメッセージをどうぞ</h2>
+                    <p data-i18n="contactCardDesc">日本食について知りたいこと、サイトへの感想などを送ってください。</p>
+                    <p>🍣 &nbsp; Japan Food Guide<br>📍 &nbsp; Tokyo, Japan</p>
+                    <p class="notice" style="color:#d0d0d0" data-i18n="formNote">このフォームは学習用デモです。メッセージは実際には送信されません。</p>
+                </aside>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-field"><label for="name" data-i18n="name">お名前</label><input id="name" name="name"
+                            required data-i18n-placeholder="namePlaceholder" placeholder="お名前を入力してください"></div>
+                    <div class="form-field"><label for="email" data-i18n="email">メールアドレス</label><input id="email"
+                            name="email" type="email" required data-i18n-placeholder="emailPlaceholder"
+                            placeholder="example@email.com"></div>
+                    <div class="form-field"><label for="message" data-i18n="message">メッセージ</label><textarea id="message"
+                            name="message" required data-i18n-placeholder="messagePlaceholder"
+                            placeholder="メッセージを入力してください"></textarea></div><button class="btn btn-primary" type="submit"
+                        data-i18n="send">メッセージを送る ↗</button>
+                    <p class="notice" id="form-result" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="brand"><span class="brand-mark">和</span><span>Japan Food Guide<small>食から知る日本</small>
+                        <p data-i18n="footerDesc">日本の料理、文化、マナーを知るための、やさしいガイド。</p>
+                    </span></div>
+                <div><strong data-i18n="quickLinks">ページ一覧</strong>
+                    <div class="footer-links"><a href="food.html" data-i18n="navFood">日本食</a><a href="culture.html"
+                            data-i18n="navCulture">食文化</a><a href="manner.html" data-i18n="navManner">食事マナー</a><a
+                            href="contact.html" data-i18n="navContact">お問い合わせ</a></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Japan Food Guide</span><span
+                    data-i18n="copyright">学習プロジェクトとして制作しました。</span></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="translations.js"></script>
+</body>
+
+</html>
